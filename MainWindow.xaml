@@ -14,8 +14,9 @@
         <RadioButton x:Name="RB4" Content="Geteilt" HorizontalAlignment="Left" Margin="374,146,0,0" VerticalAlignment="Top" Checked="RB4_Checked"/>
         <Button x:Name="B1" Content="Berechnen" HorizontalAlignment="Left" Margin="388,217,0,0" VerticalAlignment="Top" Click="B1_Click"/>
         <TextBox x:Name="TB3" HorizontalAlignment="Left" Margin="92,136,0,0" TextWrapping="Wrap" Text="Zähler" VerticalAlignment="Top" Width="120" TextChanged="TB3_TextChanged"/>
-        <RadioButton x:Name="RB5" Content="Potenz" HorizontalAlignment="Left" Margin="558,43,0,0" VerticalAlignment="Top"/>
-        <RadioButton x:Name="RB6" Content="Wurzel" HorizontalAlignment="Left" Margin="558,124,0,0" VerticalAlignment="Top"/>
+        <RadioButton x:Name="RB5" Content="Potenz" HorizontalAlignment="Left" Margin="558,43,0,0" VerticalAlignment="Top" Checked="RB5_Checked"/>
+        <RadioButton x:Name="RB6" Content="Wurzel" HorizontalAlignment="Left" Margin="558,124,0,0" VerticalAlignment="Top" Checked="RB6_Checked"/>
+        <Label x:Name="op" Content="Label" HorizontalAlignment="Left" Margin="133,103,0,0" VerticalAlignment="Top"/>
 
     </Grid>
 </Window>
